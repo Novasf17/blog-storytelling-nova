@@ -19,3 +19,4 @@ Melalui blog ini, saya berbagi cerita tentang ketertarikan terhadap dunia teknol
 Blog ini dibuat untuk memenuhi tugas storytelling sekaligus menjadi dokumentasi perjalanan dan pengalaman saya selama belajar di bidang Teknik Informatika.
 
 ## Link Website
+https://novasf17.github.io/blog-storytelling-nova/ 
