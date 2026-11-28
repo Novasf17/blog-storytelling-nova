@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cerita perjalanan Nova dari rasa suka pada teknologi, belajar Teknik Informatika dari nol, hingga mulai mengajar Informatika.">
+  <title>Perjalanan Saya di Teknik Informatika | Nova Siti F</title>
+  <style>
+    :root{--bg:#0b1020;--surface:#121a30;--surface2:#18233d;--text:#edf2ff;--muted:#aab6d0;--accent:#9b8cff;--mint:#55d6be;--line:rgba(255,255,255,.11)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 12% 8%,rgba(111,91,255,.18),transparent 28rem),radial-gradient(circle at 90% 35%,rgba(49,202,180,.1),transparent 25rem),var(--bg);color:var(--text);line-height:1.8}
+    a{color:inherit;text-decoration:none}.container{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .logo{font-weight:850;letter-spacing:-.5px}.logo span{color:var(--accent)}
+    .nav-links{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.nav-links a:hover{color:#fff}
+    .menu-btn{display:none;border:1px solid var(--line);background:var(--surface);color:white;border-radius:10px;padding:8px 12px}
+    .hero{padding:88px 0 76px;display:grid;grid-template-columns:1.25fr .75fr;gap:42px;align-items:center}
+    .eyebrow,.kicker{color:var(--mint);font-size:.8rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+    .eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:18px}.eyebrow:before{content:"";width:27px;height:2px;background:var(--mint)}
+    h1{font-size:clamp(2.45rem,6vw,4.55rem);line-height:1.09;letter-spacing:-2px;margin-bottom:22px}
+    h1 span{color:var(--accent)}.hero p{color:var(--muted);max-width:660px;font-size:1.06rem}
+    .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
+    .btn{display:inline-flex;padding:12px 19px;border-radius:12px;font-weight:750;font-size:.92rem;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:linear-gradient(135deg,#8170ff,#a18fff);color:#101329;border:0}.btn:hover{transform:translateY(-2px)}
+    .hero-card{min-height:300px;border:1px solid var(--line);border-radius:27px;background:linear-gradient(145deg,rgba(155,140,255,.18),rgba(85,214,190,.08)),var(--surface);padding:28px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+    .hero-card:after{content:"</>";position:absolute;right:-5px;bottom:8px;font-size:8rem;font-weight:900;color:rgba(255,255,255,.06)}
+    .hero-icon{font-size:2.5rem}.tag{display:inline-block;border:1px solid var(--line);background:rgba(255,255,255,.05);border-radius:999px;padding:5px 12px;color:#d8d2ff;font-size:.78rem}
+    .hero-card h2{font-size:1.55rem;line-height:1.35;max-width:270px;margin-top:13px}.hero-card p{font-size:.9rem;color:var(--muted);margin-top:8px}
+    section{padding:55px 0}.section-heading{margin-bottom:28px}.section-title{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.25;margin-top:7px;letter-spacing:-.8px}
+    .section-heading>p{color:var(--muted);margin-top:10px;max-width:730px}
+    .story-layout{display:grid;grid-template-columns:205px 1fr;gap:32px;align-items:start}
+    .story-index{position:sticky;top:100px;display:grid;gap:10px}.story-index a{padding:8px 12px;border-left:2px solid var(--line);color:var(--muted);font-size:.9rem}.story-index a:hover{border-color:var(--accent);color:white}
+    .story-content{display:grid;gap:17px}.story-block{background:rgba(18,26,48,.84);border:1px solid var(--line);border-radius:18px;padding:24px 26px}
+    .story-block h3{font-size:1.15rem;color:#dcd7ff;margin-bottom:10px}.story-block p{color:#c0c9dd;margin-top:10px}
+    .quote{margin:26px 0;padding:21px 24px;border-left:3px solid var(--mint);background:rgba(85,214,190,.07);border-radius:0 14px 14px 0;color:#e4fff9;font-size:1.08rem;font-weight:650}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:23px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(155deg,rgba(24,35,61,.95),rgba(18,26,48,.9))}
+    .card .icon{font-size:1.8rem;margin-bottom:12px}.card h3{font-size:1.05rem;margin-bottom:8px}.card p{color:var(--muted);font-size:.92rem}
+    .closing{padding:36px;border:1px solid rgba(155,140,255,.3);border-radius:24px;background:linear-gradient(120deg,rgba(155,140,255,.15),rgba(85,214,190,.08))}
+    .closing p{color:#cbd4e8;margin-top:13px}
+    footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.86rem;text-align:center}.top-link{color:var(--mint)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:62px}.hero-card{min-height:230px}.story-layout{grid-template-columns:1fr}.story-index{position:static;display:flex;flex-wrap:wrap}.story-index a{border-left:0;border-bottom:2px solid var(--line);padding:5px 8px}.cards{grid-template-columns:1fr}.menu-btn{display:inline-block}.nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:#10182b;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.nav-links.show{display:flex}.closing{padding:25px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="nav container">
+    <a class="logo" href="#home">Nova<span>.</span>Journey</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#story">My Story</a><a href="#lessons">Lessons</a><a href="#future">My Future</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero container" id="home">
+    <div>
+      <div class="eyebrow">My Learning Journey</div>
+      <h1>Dari Rasa Penasaran Menjadi <span>Perjalanan</span></h1>
+      <p>
+        Cerita saya sebagai mahasiswa Teknik Informatika: berawal dari rasa suka pada teknologi,
+        belajar dari nol, melewati keraguan, sampai menemukan alasan untuk terus melangkah.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="#story">Baca Cerita Saya ↓</a>
+        <a class="btn" href="#future">Harapan Saya</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-icon">💻</div>
+      <div>
+        <span class="tag">Student • Informatics • Educator</span>
+        <h2>Belajar, bertahan, lalu berbagi ilmu.</h2>
+        <p>Setiap proses punya tantangan, dan setiap tantangan bisa menjadi pelajaran.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="story">
+    <div class="section-heading">
+      <div class="kicker">The Story Behind My Journey</div>
+      <h2 class="section-title">Perjalanan Saya Mengenal Dunia Teknik Informatika</h2>
+      <p>Bukan perjalanan yang selalu mudah, tetapi banyak hal berharga yang saya temukan di dalamnya.</p>
+    </div>
+
+    <div class="story-layout">
+      <aside class="story-index" aria-label="Daftar isi cerita">
+        <a href="#school">01. Sebelum kuliah</a>
+        <a href="#beginning">02. Memulai dari nol</a>
+        <a href="#doubt">03. Pernah merasa ragu</a>
+        <a href="#now">04. Terus melangkah</a>
+      </aside>
+
+      <article class="story-content">
+        <div class="story-block" id="school">
+          <h3>01 — Rasa Suka yang Sudah Ada Sejak Sekolah</h3>
+          <p>
+            Ketertarikan saya terhadap dunia teknologi sebenarnya sudah muncul sejak masih sekolah.
+            Saya senang dengan hal-hal yang berhubungan dengan teknologi dan komputer, meskipun saat itu
+            saya belum benar-benar bisa menggunakannya atau memahami cara kerjanya secara mendalam.
+            Ada rasa penasaran yang membuat saya ingin tahu lebih banyak.
+          </p>
+          <p>
+            Setelah menyelesaikan sekolah di Madrasah Aliyah (MA), saya mulai memikirkan langkah
+            berikutnya. Saya akhirnya memutuskan untuk melanjutkan kuliah di jurusan Teknik Informatika.
+            Keputusan itu saya ambil karena ingin mengenal dunia teknologi lebih dekat dan menjadikannya
+            sebagai tantangan baru untuk diri saya sendiri.
+          </p>
+        </div>
+
+        <div class="story-block" id="beginning">
+          <h3>02 — Memulai Kuliah dengan Pengetahuan yang Masih Nol</h3>
+          <p>
+            Saat awal masuk kuliah, saya tidak datang dengan bekal pengetahuan komputer yang banyak.
+            Latar belakang pendidikan saya sebelumnya adalah MA, yang tidak memiliki jurusan khusus
+            yang mengarah ke komputer atau pemrograman. Saya juga memulai perjalanan ini bersama seorang
+            teman, dengan pengetahuan tentang bidang tersebut yang masih sangat terbatas.
+          </p>
+          <p>
+            Justru karena belum banyak tahu, saya merasa tertantang untuk belajar. Saya ingin mengetahui
+            lebih dalam tentang teknologi, memahami bagaimana program dibuat, dan mencoba hal-hal yang
+            sebelumnya hanya saya lihat dari luar. Ketika mulai mengenal coding dan materi baru di
+            perkuliahan, saya merasa senang karena mendapatkan pengalaman dan pengetahuan yang belum
+            pernah saya pelajari sebelumnya.
+          </p>
+          <p>
+            Tentu saja, prosesnya tidak selalu langsung mudah. Ada materi yang perlu dipelajari berulang
+            kali dan ada hal-hal yang membutuhkan waktu untuk dipahami. Namun, dari situ saya belajar
+            bahwa tidak masalah memulai dari nol selama saya mau berusaha.
+          </p>
+        </div>
+
+        <div class="story-block" id="doubt">
+          <h3>03 — Keraguan di Tengah Perjalanan</h3>
+          <p>
+            Memasuki pertengahan masa kuliah, saya pernah merasa ragu dan takut apakah saya benar-benar
+            bisa menyelesaikan kuliah di jurusan ini. Perbedaan latar belakang sekolah membuat saya
+            terkadang merasa harus berusaha lebih keras untuk mengikuti materi. Ada saat-saat ketika
+            perjalanan ini terasa berat dan saya mempertanyakan kemampuan diri sendiri.
+          </p>
+          <p>
+            Selain itu, ada pengalaman yang cukup membekas. Teman yang dahulu bersama saya mendaftar
+            kuliah akhirnya memilih untuk berhenti dari perjalanan tersebut dan bekerja. Saya merasa
+            sedih karena dulu kami memulai langkah ini bersama. Saya juga mengetahui bahwa ia kemudian
+            berpindah kampus. Walaupun jalan yang kami pilih akhirnya berbeda, saya tetap menghargai
+            keputusan dan perjalanan masing-masing.
+          </p>
+          <p>
+            Pengalaman itu membuat saya semakin sadar bahwa setiap orang memiliki waktu dan pilihan
+            hidupnya sendiri. Untuk diri saya, saya ingin tetap memperjuangkan cita-cita yang sudah
+            saya mulai. Saya ingin membuktikan kepada diri sendiri bahwa saya mampu menyelesaikan
+            perjalanan ini.
+          </p>
+        </div>
+
+        <div class="story-block" id="now">
+          <h3>04 — Bertahan, Menikmati Proses, dan Terus Melangkah</h3>
+          <p>
+            Ada satu keyakinan yang selalu saya pegang: ketika kita sudah memulai sebuah perjalanan,
+            kita harus berusaha sampai ke tujuannya. Keyakinan itu yang membuat saya tetap melanjutkan
+            kuliah sampai sekarang. Seiring berjalannya waktu, saya mulai merasa lebih nyaman dan
+            menikmati proses belajar di Teknik Informatika. Hal-hal yang dulu terasa asing perlahan
+            menjadi pengalaman yang menarik.
+          </p>
+          <p>
+            Saat ini saya ingin fokus menyelesaikan perkuliahan sampai semester delapan dan berharap
+            dapat wisuda pada tahun 2027. Di luar kegiatan kuliah, saya juga mulai terjun ke dunia
+            pendidikan sebagai guru Teknik Informatika. Pengalaman tersebut terasa berarti bagi saya,
+            karena saya tidak hanya belajar tentang teknologi, tetapi juga mulai membagikan pengetahuan
+            kepada orang lain.
+          </p>
+          <p>
+            Ada kebahagiaan tersendiri ketika menyadari bahwa perjalanan yang dulu dimulai dengan
+            pengetahuan yang masih sangat terbatas kini membawa saya pada pengalaman mengajar.
+            Saya masih harus banyak belajar, tetapi pengalaman ini membuat saya semakin yakin untuk
+            terus mengembangkan diri.
+          </p>
+        </div>
+      </article>
+    </div>
+
+    <div class="quote">
+      “Saya mungkin memulai dari nol, tetapi saya tidak ingin berhenti sebelum sampai pada tujuan.”
+    </div>
+  </section>
+
+  <section class="container" id="lessons">
+    <div class="section-heading">
+      <div class="kicker">What This Journey Taught Me</div>
+      <h2 class="section-title">Pelajaran yang Saya Dapatkan</h2>
+      <p>Lebih dari sekadar belajar komputer, perjalanan ini juga mengajarkan saya tentang diri sendiri.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="icon">🌱</div><h3>Berani Memulai</h3><p>Tidak harus sudah ahli untuk mencoba sesuatu yang baru. Kemauan belajar adalah langkah awal yang penting.</p></div>
+      <div class="card"><div class="icon">🧩</div><h3>Tekun Menghadapi Tantangan</h3><p>Kesulitan dan kebingungan merupakan bagian dari proses. Saya belajar untuk mencoba lagi dan mencari jalan keluar.</p></div>
+      <div class="card"><div class="icon">🤝</div><h3>Berbagi Pengetahuan</h3><p>Ilmu yang dipelajari akan terasa lebih bermanfaat ketika bisa dibagikan dan membantu orang lain belajar.</p></div>
+    </div>
+  </section>
+
+  <section class="container" id="future">
+    <div class="closing">
+      <div class="kicker">Looking Forward</div>
+      <h2 class="section-title">Tujuan yang Ingin Saya Capai</h2>
+      <p>
+        Untuk saat ini, salah satu tujuan terdekat saya adalah menyelesaikan kuliah sampai semester
+        delapan dan bisa mengikuti wisuda pada tahun 2027. Saya ingin menyelesaikan apa yang sudah
+        saya mulai, sekaligus membuktikan kepada diri sendiri bahwa usaha dan ketekunan selama ini
+        tidak sia-sia.
+      </p>
+      <p>
+        Ke depannya, saya berharap dapat terus berkembang di bidang Informatika dan menjadi guru
+        atau tenaga pendidik yang bisa mengenalkan teknologi kepada siswa. Saya ingin membantu mereka
+        memahami bahwa belajar teknologi tidak harus selalu dimulai dengan kemampuan yang sudah tinggi.
+        Semua orang bisa belajar secara bertahap, termasuk saya yang dulu juga memulainya dari nol.
+      </p>
+      <p>
+        Perjalanan saya masih panjang dan tentu masih banyak hal yang perlu dipelajari. Namun, saya
+        ingin terus melangkah, menikmati prosesnya, dan suatu hari nanti melihat kembali perjalanan
+        ini dengan rasa bangga karena saya tidak menyerah di tengah jalan.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Nova Siti F's Learning Journey • Blog Storytelling Mahasiswa Teknik Informatika</p>
+    <p><a class="top-link" href="#home">Kembali ke atas ↑</a></p>
+  </div>
+</footer>
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+  menuBtn.addEventListener("click", () => navLinks.classList.toggle("show"));
+  document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => navLinks.classList.remove("show"));
+  });
+</script>
+</body>
+</html>
