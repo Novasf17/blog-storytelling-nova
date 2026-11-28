@@ -20,3 +20,4 @@ Blog ini dibuat untuk memenuhi tugas storytelling sekaligus menjadi dokumentasi 
 
 ## Link Website
 https://novasf17.github.io/blog-storytelling-nova/ 
+https://novasf17.github.io/blog-storytelling-nova/
